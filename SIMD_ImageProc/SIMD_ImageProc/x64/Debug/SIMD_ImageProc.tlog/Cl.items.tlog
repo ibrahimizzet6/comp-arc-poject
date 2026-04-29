@@ -1,0 +1,16 @@
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\brightness_mt.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\brightness_mt.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\brightness_simd.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\brightness_simd.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\brightness_single.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\brightness_single.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\contrast_multithread.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\contrast_multithread.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\contrast_simd.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\contrast_simd.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\contrast_single.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\contrast_single.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\gaussian_multithread.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\gaussian_multithread.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\gaussian_simd.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\gaussian_simd.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\gaussian_single.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\gaussian_single.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\grayscale_multithread.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\grayscale_multithread.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\grayscale_simd.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\grayscale_simd.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\grayscale_single.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\grayscale_single.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\main.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\main.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\sobel_mt.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\sobel_mt.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\sobel_simd.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\sobel_simd.obj
+C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\sobel_single.cpp;C:\Users\BB\source\repos\SIMD_ImageProc\SIMD_ImageProc\x64\Debug\sobel_single.obj
